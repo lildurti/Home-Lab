@@ -6,6 +6,7 @@ Hands-on projects in Linux administration, networking, and security. The reports
 
 | Project | What it demonstrates |
 | --- | --- |
+| [**09 · DHCP Server Administration**](09-dhcp-server/README.md) | Configured dynamic leases and a client reservation, diagnosed a network mismatch, and verified recovery after a DHCP outage. |
 | **03 · Credential Harvesting Detection** | Built a server-side detection script and validated it against simulated submissions using Apache access logs. |
 | **04 · Network Scan Detection** | Documented a lab exercise on how an intrusion detection system observes scan traffic. |
 
